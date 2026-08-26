@@ -1,33 +1,37 @@
 # Hi, I'm Jonathan Médor
 
-**IT Systems & Network Specialist | Cybersecurity Enthusiast | Automation & Infrastructure**
+**IT Systems & Network Specialist | Cybersecurity & GRC Enthusiast | Infrastructure Automation**
 
-I design, secure, and maintain resilient enterprise IT infrastructure. My focus centers on network architecture, system administration, endpoint management, and automated security pipelines.
+I bridge enterprise network operations, systems administration, and robust cybersecurity governance. My work centers on designing resilient IT infrastructure, automating telemetry pipelines, and aligning systems with industry risk and compliance frameworks (NIST CSF, ISO/IEC 27001, CIS Controls).
 
 ---
 
-### 🛠️ Technical Toolkit
+### 🛠️ Technical Toolkit & Governance
 
-* **Networking & Systems:** TCP/IP, VLANs, Routing/Switching, Firewalls, DNS/DHCP, Active Directory, Windows Server, Linux (RHEL/Ubuntu)
-* **Security & Telemetry:** SIEM Event Monitoring, Log Pipelines, SCADA/ICS Security Fundamentals, CompTIA Security+ Frameworks, Threat Mitigation
-* **Scripting & Automation:** Python (Automation, Data Parsing, Log Telemetry), Bash, PowerShell
-* **Hardware & Deployment:** Enterprise Infrastructure, Cable Management, System Upgrades, Diagnostic Troubleshooting
+* **Governance, Risk & Compliance (GRC):** NIST CSF, ISO/IEC 27001, CIS Critical Security Controls, Security Control Assessment, Policy Documentation, Risk Management Framework (RMF), Audit Readiness
+* **Networking & Infrastructure:** TCP/IP, VLANs, Subnetting, Routing & Switching, Firewalls, DNS/DHCP, Active Directory, Windows Server, Linux (RHEL/Ubuntu)
+* **Security Telemetry & Operations:** SIEM Monitoring, Event Log Ingestion, Threat Analysis, SCADA/ICS Security Fundamentals, Access Control Lists (ACLs)
+* **Scripting & Automation:** Python (Log Telemetry, Parser Tools, Security Automation), PowerShell, Bash
 
 ---
 
 ### 🚀 Featured Projects & Repositories
 
+* **[GRC-NIST-Control-Audit-Framework](https://github.com/)**  
+  A structured compliance and assessment framework mapping baseline enterprise IT controls to NIST CSF and CIS Controls, complete with audit checklists and remediation workflows.
+  * *Tech / Focus:* GRC, Compliance Auditing, NIST CSF, Policy Alignment, Risk Scoring
+
 * **[SIEM-Log-Telemetry-Pipeline](https://github.com/)**  
-  Automated ingestion and parsing script in Python designed to extract security event logs, identify anomalous activity, and forward formatted alerts.
-  * *Tech:* Python, RegEx, Syslog, JSON
+  Python automation pipeline designed to ingest, normalize, and parse Syslog/Windows Event data to detect policy violations and anomalous authentication events.
+  * *Tech:* Python, Syslog, JSON, Regex, Telemetry Analysis
 
 * **[Network-Auditor-Toolkit](https://github.com/)**  
-  PowerShell and Bash scripts for network topology mapping, port auditing, and baseline system security checks across subnet environments.
-  * *Tech:* Bash, PowerShell, Nmap, Network Protocols
+  Automated PowerShell and Bash utilities to audit active endpoints, identify open port discrepancies, and enforce baseline network segmentation policies.
+  * *Tech:* PowerShell, Bash, Nmap, Network Hardening
 
-* **[Industrial-Control-Security-Lab](https://github.com/)**  
-  Documentation and configuration blueprints for isolating SCADA/ICS environments and applying defense-in-depth network segmentation.
-  * *Tech:* Network Segmentation, Access Control Lists (ACLs), Security Architecture
+* **[ICS-SCADA-Defense-In-Depth-Lab](https://github.com/)**  
+  Architecture blueprints and technical documentation implementing Purdue Model network segmentation and strict access controls for critical infrastructure.
+  * *Tech:* SCADA/ICS Security, Network Segmentation, Firewalls, Threat Mitigation
 
 ---
 
