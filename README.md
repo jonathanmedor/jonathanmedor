@@ -21,11 +21,11 @@ I bridge enterprise network operations, systems administration, and robust cyber
   A zero-dependency Python CLI tool that automates User Access Reviews (UAR) and Segregation of Duties (SoD) auditing by reconciling HR rosters against IAM entitlement exports and a configurable JSON conflict matrix. Generates interactive HTML dashboards, Markdown, CSV, and JSON audit reports.
   * *Tech / Focus:* Python, GRC, IAM, User Access Reviews, Segregation of Duties (SoD), SOX ITGC, NIST 800-53, ISO 27001, SOC 2
 
-#### 🗺️ Upcoming / Planned Projects
+* **[GRC-NIST-Control-Audit-Framework](https://github.com/jonathanmedor/GRC-NIST-Control-Audit-Framework)** — *Live*  
+  A zero-dependency Python compliance assessment, quantitative risk-scoring, and POA&M remediation framework mapping 24 baseline enterprise IT controls across NIST CSF 2.0, CIS Controls v8 (IG1–IG3), NIST SP 800-53, and ISO/IEC 27001. Features automated evidence-integrity checks and interactive HTML, Markdown, CSV, and JSON deliverables.
+  * *Tech / Focus:* Python, GRC, Compliance Auditing, NIST CSF 2.0, CIS Controls v8, Risk Scoring, POA&M
 
-* **GRC-NIST-Control-Audit-Framework** *(In Planning)*  
-  A structured compliance and assessment framework mapping baseline enterprise IT controls to NIST CSF and CIS Controls, complete with audit checklists and remediation workflows.
-  * *Tech / Focus:* GRC, Compliance Auditing, NIST CSF, Policy Alignment, Risk Scoring
+#### 🗺️ Upcoming / Planned Projects
 
 * **SIEM-Log-Telemetry-Pipeline** *(In Planning)*  
   Python automation pipeline designed to ingest, normalize, and parse Syslog/Windows Event data to detect policy violations and anomalous authentication events.
