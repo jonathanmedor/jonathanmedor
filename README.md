@@ -41,11 +41,20 @@ I bridge enterprise network operations, systems administration, and robust cyber
 
 ---
 
-### 📊 GitHub Stats
+### 🛡️ Core Skills & Frameworks
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jonathanmedor&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonathanmedor&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <br />
+  <img src="https://img.shields.io/badge/NIST_CSF-0F172A?style=for-the-badge" alt="NIST CSF" />
+  <img src="https://img.shields.io/badge/ISO_27001-1E3A8A?style=for-the-badge" alt="ISO 27001" />
+  <img src="https://img.shields.io/badge/SOC_2-0369A1?style=for-the-badge" alt="SOC 2" />
+  <img src="https://img.shields.io/badge/CIS_Controls-0F766E?style=for-the-badge" alt="CIS Controls" />
+  <img src="https://img.shields.io/badge/SOX_ITGC-334155?style=for-the-badge" alt="SOX ITGC" />
 </div>
 
 ---
