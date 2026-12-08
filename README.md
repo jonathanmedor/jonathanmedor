@@ -1,6 +1,6 @@
 # Hi, I'm Jonathan Médor
 
-**IT Systems & Network Specialist | Cybersecurity & GRC Enthusiast | Infrastructure Automation**
+**IT Systems & Network Specialist | Cybersecurity Analyst & GRC Enthusiast | Infrastructure Automation**
 
 I bridge enterprise network operations, systems administration, and robust cybersecurity governance. My work centers on designing resilient IT infrastructure, automating telemetry pipelines, and aligning systems with industry risk and compliance frameworks (NIST CSF, ISO/IEC 27001, CIS Controls).
 
