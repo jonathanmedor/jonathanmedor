@@ -46,12 +46,21 @@ I bridge enterprise network operations, systems administration, and robust cyber
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Nmap-0C4A6E?style=for-the-badge" alt="Nmap" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <br />
-  <img src="https://img.shields.io/badge/NIST_CSF-0F172A?style=for-the-badge" alt="NIST CSF" />
+  <img src="https://img.shields.io/badge/SIEM_%26_Syslog-7C2D12?style=for-the-badge" alt="SIEM & Syslog" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-991B1B?style=for-the-badge" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/IAM_%26_SoD-1D4ED8?style=for-the-badge" alt="IAM & SoD" />
+  <img src="https://img.shields.io/badge/Purdue_Model-4338CA?style=for-the-badge" alt="Purdue Model" />
+  <img src="https://img.shields.io/badge/NIST_800--82-312E81?style=for-the-badge" alt="NIST 800-82" />
+  <img src="https://img.shields.io/badge/IEC_62443-115E59?style=for-the-badge" alt="IEC 62443" />
+  <br />
+  <img src="https://img.shields.io/badge/NIST_CSF_2.0-0F172A?style=for-the-badge" alt="NIST CSF 2.0" />
+  <img src="https://img.shields.io/badge/NIST_800--53-1E293B?style=for-the-badge" alt="NIST 800-53" />
+  <img src="https://img.shields.io/badge/CIS_Controls_v8-0F766E?style=for-the-badge" alt="CIS Controls v8" />
   <img src="https://img.shields.io/badge/ISO_27001-1E3A8A?style=for-the-badge" alt="ISO 27001" />
   <img src="https://img.shields.io/badge/SOC_2-0369A1?style=for-the-badge" alt="SOC 2" />
-  <img src="https://img.shields.io/badge/CIS_Controls-0F766E?style=for-the-badge" alt="CIS Controls" />
   <img src="https://img.shields.io/badge/SOX_ITGC-334155?style=for-the-badge" alt="SOX ITGC" />
 </div>
 
