@@ -29,15 +29,13 @@ I bridge enterprise network operations, systems administration, and robust cyber
   A zero-dependency Python telemetry ingestion, normalization, and rule-based detection pipeline for RFC 3164/5424 Syslog and Windows Security Events. Supports sliding-window thresholds, compromise sequence correlation, regex/signature matching, and off-hours policy detections mapped to MITRE ATT&CK and NIST 800-53, outputting interactive HTML dashboards, Markdown, CSV, JSON, and ECS-inspired JSONL streams.
   * *Tech / Focus:* Python, SIEM, Syslog, Windows Event Logs, Detection Engineering, MITRE ATT&CK, JSONL, Regex
 
-#### 🗺️ Upcoming / Planned Projects
+* **[Network-Auditor-Toolkit](https://github.com/jonathanmedor/Network-Auditor-Toolkit)** — *Live*  
+  Read-only-by-default PowerShell and Bash utilities that audit Windows and Linux endpoints, reconcile Nmap XML (`-oX`) scans against a shared JSON port and zone segmentation baseline, and flag rogue hosts, prohibited services, and policy drift with HTML, Markdown, CSV, and JSON reports.
+  * *Tech / Focus:* PowerShell, Bash, Nmap, Network Hardening, Segmentation Auditing, CIS Controls v8, NIST 800-53
 
-* **Network-Auditor-Toolkit** *(In Planning)*  
-  Automated PowerShell and Bash utilities to audit active endpoints, identify open port discrepancies, and enforce baseline network segmentation policies.
-  * *Tech:* PowerShell, Bash, Nmap, Network Hardening
-
-* **ICS-SCADA-Defense-In-Depth-Lab** *(In Planning)*  
-  Architecture blueprints and technical documentation implementing Purdue Model network segmentation and strict access controls for critical infrastructure.
-  * *Tech:* SCADA/ICS Security, Network Segmentation, Firewalls, Threat Mitigation
+* **[ICS-SCADA-Defense-In-Depth-Lab](https://github.com/jonathanmedor/ICS-SCADA-Defense-In-Depth-Lab)** — *Live*  
+  Architecture blueprints, Purdue Model (Levels 0–5 + Level 3.5 IDMZ) network segmentation designs, default-deny IT/IDMZ/OT firewall ACL matrices (`nftables`), MITRE ATT&CK for ICS threat models, and virtual lab verification checklists aligned with IEC 62443 and NIST SP 800-82 Rev. 3.
+  * *Tech / Focus:* SCADA/ICS Security, Purdue Model, Network Segmentation, Firewalls, IEC 62443, NIST SP 800-82, MITRE ATT&CK for ICS
 
 ---
 
