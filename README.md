@@ -25,11 +25,11 @@ I bridge enterprise network operations, systems administration, and robust cyber
   A zero-dependency Python compliance assessment, quantitative risk-scoring, and POA&M remediation framework mapping 24 baseline enterprise IT controls across NIST CSF 2.0, CIS Controls v8 (IG1–IG3), NIST SP 800-53, and ISO/IEC 27001. Features automated evidence-integrity checks and interactive HTML, Markdown, CSV, and JSON deliverables.
   * *Tech / Focus:* Python, GRC, Compliance Auditing, NIST CSF 2.0, CIS Controls v8, Risk Scoring, POA&M
 
-#### 🗺️ Upcoming / Planned Projects
+* **[SIEM-Log-Telemetry-Pipeline](https://github.com/jonathanmedor/SIEM-Log-Telemetry-Pipeline)** — *Live*  
+  A zero-dependency Python telemetry ingestion, normalization, and rule-based detection pipeline for RFC 3164/5424 Syslog and Windows Security Events. Supports sliding-window thresholds, compromise sequence correlation, regex/signature matching, and off-hours policy detections mapped to MITRE ATT&CK and NIST 800-53, outputting interactive HTML dashboards, Markdown, CSV, JSON, and ECS-inspired JSONL streams.
+  * *Tech / Focus:* Python, SIEM, Syslog, Windows Event Logs, Detection Engineering, MITRE ATT&CK, JSONL, Regex
 
-* **SIEM-Log-Telemetry-Pipeline** *(In Planning)*  
-  Python automation pipeline designed to ingest, normalize, and parse Syslog/Windows Event data to detect policy violations and anomalous authentication events.
-  * *Tech:* Python, Syslog, JSON, Regex, Telemetry Analysis
+#### 🗺️ Upcoming / Planned Projects
 
 * **Network-Auditor-Toolkit** *(In Planning)*  
   Automated PowerShell and Bash utilities to audit active endpoints, identify open port discrepancies, and enforce baseline network segmentation policies.
